@@ -50,7 +50,7 @@ mdeq = "mdeq:main"
 
 [dependency-groups]
 test = ["pytest", "pytest-cov", "pytest-xdist", "nox"]
-lint = ["ruff==0.17.6"]
+lint = ["ruff==0.17.7"]
 dev = [
     "cogapp",
     "docformatter",
