@@ -1041,7 +1041,7 @@ wheels = [
 
 [[package]]
 name = "scinexus"
-version = "2026.10.26"
+version = "2026.12.18"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "charset-normalizer" },
@@ -1050,9 +1050,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "typeguard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ff/32/07d0d1dd0550346d9288b0c141f72c8c02f9fd4746bdc1c7082e05653c4a/scinexus-2026.10.26.tar.gz", hash = "sha256:2672a588d65806364d82dcca4975c0cc0be5f54a94801416efe78998ae1f17a6", size = 545309, upload-time = "2026-10-26T05:46:35.288Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/94/b8/97cb7461a590903d4c3208fcce3a6427513294a585ca2c8e7aa1a0e84ff6/scinexus-2026.12.18.tar.gz", hash = "sha256:2e82fd09cac05d45a7f2edacc72c846f60eea7cba10e572001e4cbf89b5f1638", size = 488037, upload-time = "2026-12-18T06:17:18.647Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e0/e5/4a5cbcea0c029838f32d229f9a752234d0afd2956f1cd7fad1c612697d9d/scinexus-2026.10.26-py3-none-any.whl", hash = "sha256:ef18f560af443e9c2a54f414585c78f20f413f47b52c70aa7b298f9d23cd3947", size = 78944, upload-time = "2026-10-26T05:46:33.655Z" },
+    { url = "https://files.pythonhosted.org/packages/96/37/a4f8c2e666679bf4bf89d1071d099faf51793b86745f5efbf6b56cc079c0/scinexus-2026.12.18-py3-none-any.whl", hash = "sha256:e8c227382e27983b2421189265762180bd061532476b5a013275f45ee7f51988", size = 82543, upload-time = "2026-12-18T06:17:17.27Z" },
 ]
 
 [package.optional-dependencies]
